@@ -87,7 +87,7 @@ This project analyses an insurance company's data to track business performance.
 
 **Rohini**
 
-* GitHub: rohini-analytics (https://github.com/your-username)
+* GitHub: [rohini-analytics](https://github.com/your-username)
 
 ---
 

@@ -86,11 +86,21 @@ This project analyses an insurance company's data to track business performance.
 5. **Tableau:** Open `TABLEAU_PROJECT.twbx` in Tableau Desktop or Tableau Public.
 ---
 
+## **How to Use This Project**
+...
+
+---
+
 ## **Author**
 
 **Rohini**
 
-* GitHub: [rohini-analytics](https://github.com/your-username)
+* GitHub: [rohini-analytics](https://github.com/rohini-analytics)
+
+---
+
+## **📊 Dashboard Previews**
+...
 
 ---
 

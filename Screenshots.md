@@ -1,6 +1,6 @@
 # **Dashboard Screenshots**
 
-This folder contains screenshots of the dashboards and SQL output used in the Insurance Analytics Project.
+This folder contains screenshots of the dashboards used in the Insurance Analytics Project.
 
 | File | Description |
 |------|-------------|

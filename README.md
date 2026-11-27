@@ -72,23 +72,9 @@ This project analyses an insurance company's data to track business performance.
 
 ---
 
-## **How to Use This Project**
 
-## **How to Use This Project**
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/rohini-analytics/Insurance-Analytics-Project.git
-   ```
-2. **SQL:** Import the source data into MySQL, then run `ROHINI_SQL_PROJECT.sql` in MySQL Workbench.
-3. **Excel:** Open `Excel_project.xlsx` in Microsoft Excel.
-4. **Power BI:** Open `Power_BI_Project.pbix` in Power BI Desktop.
-5. **Tableau:** Open `TABLEAU_PROJECT.twbx` in Tableau Desktop or Tableau Public.
----
-
-## **How to Use This Project**
-...
-
+🔗 **Project Repository:** [Insurance-Analytics-Project](https://github.com/rohini-analytics/Insurance-Analytics-Project)
 ---
 
 ## **Author**
